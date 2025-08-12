@@ -1,5 +1,8 @@
 body {
     font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
 }
 
 .section-one {
@@ -10,10 +13,29 @@ body {
 .header {
     display: flex;
     justify-content: space-between;
+    background-color: #1f2937;
+    color: white;
+    padding: 15px 100px;
 }
 
 ul {
     display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    margin-left: 10px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.links {
+    align-self: center;
 }
 
 .content-one {
@@ -51,4 +73,10 @@ h2 {
 
 .promo-button {
     align-self: center;
+}
+
+.section-five {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
