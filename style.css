@@ -1,0 +1,21 @@
+body {
+    font-family: Roboto;
+}
+
+.section-one {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+}
+
+.content-one {
+    display: flex;
+}
