@@ -44,3 +44,11 @@ h2 {
 .citation {
     align-self: flex-end;
 }
+
+.section-four {
+    display: flex;
+}
+
+.promo-button {
+    align-self: center;
+}
