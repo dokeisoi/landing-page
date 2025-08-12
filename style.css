@@ -28,3 +28,19 @@ h2 {
     display: flex;
     justify-content: center;
 }
+
+.section-three {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 400px;
+}
+
+.citation {
+    align-self: flex-end;
+}
