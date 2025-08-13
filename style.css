@@ -98,16 +98,23 @@ h2 {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: rgb(232, 231, 231);
 }
 
 .quote {
     display: flex;
     flex-direction: column;
-    flex-basis: 400px;
+    flex-basis: 600px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-style: italic;
 }
 
 .citation {
     align-self: flex-end;
+    font-weight: 900;
 }
 
 .section-four {
