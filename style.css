@@ -45,7 +45,7 @@ li {
     height: 300px;
     background-color: #1f2937;
     color: white;
-    gap: 2em;
+    justify-content: space-between;
 }
 
 .hero-text {
