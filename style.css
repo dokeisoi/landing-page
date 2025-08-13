@@ -119,14 +119,40 @@ h2 {
 
 .section-four {
     display: flex;
+    height: 300px;
+    justify-content: center;
 }
 
+.promo-bottom {
+    background-color: #3882f6;
+    border-radius: 10px;
+    color: white;
+    padding: 0 20px;
+    display: flex;
+    height: 150px;
+    align-self: center;
+    flex-basis: 700px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.promo-left p {
+    font-size: 12px;
+}
 .promo-button {
     align-self: center;
+    background-color: #3882f6;
+    border: 2px solid white;
+    color: white;
+    border-radius: 6px;
+    padding: 5px 20px;
 }
 
 .section-five {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #1f2937;
+    height: 90px;
+    color: white;
 }
