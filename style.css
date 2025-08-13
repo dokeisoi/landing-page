@@ -15,7 +15,7 @@ body {
     justify-content: space-between;
     background-color: #1f2937;
     color: white;
-    padding: 15px 100px;
+    padding: 15px 120px;
 }
 
 ul {
@@ -36,10 +36,36 @@ li {
 
 .links {
     align-self: center;
+    color: lightgray;
 }
 
 .content-one {
     display: flex;
+    padding: 0 120px;
+    height: 300px;
+    background-color: #1f2937;
+    color: white;
+    gap: 2em;
+}
+
+.hero-text {
+    align-self: center;
+}
+
+.cover-img {
+    align-self: center;
+}
+
+.hero-text button {
+    padding: 5px 20px;
+    background-color: #3882f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.hero-text p {
+    color: lightgray;
 }
 
 h2 {
